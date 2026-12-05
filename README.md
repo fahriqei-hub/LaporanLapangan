@@ -75,10 +75,10 @@ Aplikasi ini menyelesaikan masalah tersebut dengan:
 ## Dokumentasi
 
 <p align="left">
-  <img width="200" alt="Screenshot 1" src="https://github.com/user-attachments/assets/33b45c12-e1e8-4659-af78-d998e63664fc" />
-  <img width="200" alt="Screenshot 2" src="https://github.com/user-attachments/assets/dd4b4aa9-15a3-450d-9bb5-a8f0981fec93" />
-  <img width="200" alt="Screenshot 3" src="https://github.com/user-attachments/assets/1a74d09b-5221-418c-892d-824ebd7f6ed7" />
-  <img width="200" alt="Screenshot 4" src="https://github.com/user-attachments/assets/67b1e7f3-f3d6-4d0a-bbfe-d175040784d0" />
+   <img width="200" alt="image" src="https://github.com/user-attachments/assets/120172af-6925-4266-a2eb-e76bbe2ccda6" />
+   <img width="200" alt="image" src="https://github.com/user-attachments/assets/bca966c6-0a13-4b72-a7a7-b5d81e672cef" />
+   <img width="200" alt="image" src="https://github.com/user-attachments/assets/1938c216-0b1c-4077-9313-d32bd6215f20" />
+   <img width="200" alt="image" src="https://github.com/user-attachments/assets/e1706aea-1c23-464e-bcf9-1cf60bd4119a" />
 </p>
 
 ## Pembuat
